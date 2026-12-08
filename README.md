@@ -34,7 +34,7 @@ Building Noeis and personalOS. Senior PM in electrification at Briggs & Stratton
 
 ## Reading
 
-*The Origin of Species* · *Poor Charlie's Almanack* · *Apple in China* · *Fortune's Formula*
+*The Origin of Species* · *Poor Charlie's Almanack* · *Apple in China* · *Fortune's Formula* · *Faust*
 
 ## How I work
 
